@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "crontab",
+      "camelcase": "Crontab",
+      "title": "Crontab",
+      "scope": "source.crontab",
+      "file-types": [
+        "crontab"
+      ],
+      "injection-regex": "^crontab$",
+      "class-name": "TreeSitterCrontab"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "crontab grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "sitiyou",
+        "email": "sitiyo@outlook.com",
+        "url": "https://github.com/slqy123"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/slqy123/tree-sitter-crontab"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
