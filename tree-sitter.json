@@ -9,6 +9,7 @@
       "file-types": [
         "crontab"
       ],
+      "highlights": "queries/highlights.scm",
       "injection-regex": "^crontab$",
       "class-name": "TreeSitterCrontab"
     }

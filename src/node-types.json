@@ -76,6 +76,22 @@
     }
   },
   {
+    "type": "environment_variable",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
     "type": "field",
     "named": true,
     "fields": {},
@@ -133,9 +149,48 @@
         {
           "type": "cron_job",
           "named": true
+        },
+        {
+          "type": "environment_variable",
+          "named": true
+        },
+        {
+          "type": "special_job",
+          "named": true
         }
       ]
     }
+  },
+  {
+    "type": "special_job",
+    "named": true,
+    "fields": {
+      "command": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "command",
+            "named": true
+          }
+        ]
+      },
+      "special": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "special_time",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "special_time",
+    "named": true,
+    "fields": {}
   },
   {
     "type": "step",
@@ -161,10 +216,6 @@
     }
   },
   {
-    "type": "\n",
-    "named": false
-  },
-  {
     "type": "#",
     "named": false
   },
@@ -181,7 +232,47 @@
     "named": false
   },
   {
+    "type": "=",
+    "named": false
+  },
+  {
+    "type": "@annually",
+    "named": false
+  },
+  {
+    "type": "@daily",
+    "named": false
+  },
+  {
+    "type": "@hourly",
+    "named": false
+  },
+  {
+    "type": "@midnight",
+    "named": false
+  },
+  {
+    "type": "@monthly",
+    "named": false
+  },
+  {
+    "type": "@reboot",
+    "named": false
+  },
+  {
+    "type": "@weekly",
+    "named": false
+  },
+  {
+    "type": "@yearly",
+    "named": false
+  },
+  {
     "type": "asterisk",
+    "named": true
+  },
+  {
+    "type": "identifier",
     "named": true
   },
   {
